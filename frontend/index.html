@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopVerse — Online Shopping for Electronics, Fashion & More</title>
+  <meta name="description" content="Shop the best deals on electronics, fashion, home, beauty and more. Free delivery, easy returns.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+  <script>
+    try {
+      var _u = localStorage.getItem("shopverse_user");
+      if (!_u || _u === "null" || _u === "undefined" || _u === "{}") {
+        window.location.replace("pages/login.html");
+      }
+    } catch (e) {
+      window.location.replace("pages/login.html");
+    }
+  </script>
+</head>
+<body>
+
+  <main class="container">
+
+    <section class="hero" id="hero" aria-label="Featured promotions">
+      <button class="hero-arrow prev" id="hero-prev" aria-label="Previous">‹</button>
+      <div id="hero-slides"></div>
+      <button class="hero-arrow next" id="hero-next" aria-label="Next">›</button>
+      <div class="hero-dots" id="hero-dots"></div>
+    </section>
+
+    <section class="section" id="category-section">
+      <div class="section-head">
+        <h2>Shop by Category</h2>
+      </div>
+      <div class="cat-grid" id="cat-grid"></div>
+    </section>
+
+    <section class="section" id="deals-section">
+      <div class="deals-wrap">
+        <div class="deals-head">
+          <h2>🔥 Deals of the Day</h2>
+          <div class="countdown" id="countdown" aria-label="Deal countdown">
+            <div class="cd-box"><div class="cd-num" id="cd-h">0</div><div class="cd-lbl">Hours</div></div>
+            <span class="cd-sep">:</span>
+            <div class="cd-box"><div class="cd-num" id="cd-m">0</div><div class="cd-lbl">Min</div></div>
+            <span class="cd-sep">:</span>
+            <div class="cd-box"><div class="cd-num" id="cd-s">0</div><div class="cd-lbl">Sec</div></div>
+          </div>
+        </div>
+        <div class="deals-grid" id="deals-grid"></div>
+      </div>
+    </section>
+
+    <div class="result-bar" id="result-bar" style="display:none;"></div>
+
+    <section class="section" id="main-products-section">
+      <div class="section-head" id="main-head">
+        <h2 id="main-title">Recommended For You</h2>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="section reveal" id="recommend-section">
+      <div class="strip">
+        <h3 class="strip-title">✨ Inspired by your browsing</h3>
+        <div class="product-grid" id="recommend-grid"></div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="recent-section" style="display:none;">
+      <div class="strip">
+        <h3 class="strip-title">🕘 Recently Viewed</h3>
+        <div class="product-grid" id="recent-grid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>window.SHOPVERSE_ROOT = "";</script>
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

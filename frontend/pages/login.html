@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login / Register — ShopVerse</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+</head>
+<body class="auth-body">
+
+  <div class="auth-wrap simple">
+
+    <div class="auth-card">
+      <div class="auth-brand"><span class="brand-mark">🛍️</span><span class="brand-text">Shop<b>Verse</b></span></div>
+
+      <div class="auth-toggle">
+        <button class="tg-btn active" id="tg-login" type="button">Login</button>
+        <button class="tg-btn" id="tg-register" type="button">Register</button>
+      </div>
+
+      <h2 id="auth-title">Login</h2>
+      <p class="sub" id="auth-sub">Access your ShopVerse account</p>
+
+      <div class="auth-field hide" id="field-name">
+        <label>Full Name</label>
+        <div class="input-wrap">
+          <span class="input-ico">👤</span>
+          <input type="text" id="name" placeholder="Rahul Sharma" autocomplete="name">
+          <div class="auth-error" id="name-err">Name must be at least 2 characters</div>
+        </div>
+      </div>
+
+      <div class="auth-field">
+        <label>Email Address</label>
+        <div class="input-wrap">
+          <span class="input-ico">✉️</span>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          <div class="auth-error" id="email-err">Please enter a valid email</div>
+        </div>
+      </div>
+
+      <div class="auth-field">
+        <label>Password</label>
+        <div class="input-wrap">
+          <span class="input-ico">🔒</span>
+          <input type="password" id="password" placeholder="Enter your password" autocomplete="current-password">
+          <button class="toggle-pw" id="toggle-pw" type="button">Show</button>
+          <div class="auth-error" id="password-err">Password is required</div>
+        </div>
+        <div class="strength-meter hide" id="strength-meter"><i id="strength-bar"></i></div>
+        <div class="strength-label hide" id="strength-label"></div>
+      </div>
+
+      <div class="auth-field hide" id="field-confirm">
+        <label>Confirm Password</label>
+        <div class="input-wrap">
+          <span class="input-ico">🔒</span>
+          <input type="password" id="confirm" placeholder="Re-enter password" autocomplete="new-password">
+          <div class="auth-error" id="confirm-err">Passwords do not match</div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary auth-btn" id="auth-btn">
+        <span class="spinner" id="auth-spin"></span><span id="auth-label">Login</span>
+      </button>
+
+      <div class="auth-alt" id="auth-alt">New to ShopVerse? <a href="#" id="auth-alt-link">Create an account</a></div>
+      <div class="auth-terms">By continuing, you agree to our <a href="#">Terms</a> & <a href="#">Privacy Policy</a>.</div>
+    </div>
+
+  </div>
+
+  <script>window.SHOPVERSE_ROOT = "../";</script>
+  <script src="../js/data.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

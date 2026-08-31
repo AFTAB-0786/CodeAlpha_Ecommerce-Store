@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — ShopVerse</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+</head>
+<body class="auth-body">
+
+  <div class="auth-wrap simple">
+
+    <div class="auth-card">
+      <div class="auth-brand"><span class="brand-mark">🛍️</span><span class="brand-text">Shop<b>Verse</b></span></div>
+
+      <h2>Create Account</h2>
+      <p class="sub">Get started in under a minute</p>
+
+      <div class="auth-field">
+        <label>Full Name</label>
+        <div class="input-wrap">
+          <span class="input-ico">👤</span>
+          <input type="text" id="name" placeholder="Rahul Sharma" autocomplete="name">
+          <div class="auth-error" id="name-err">Name must be at least 2 characters</div>
+        </div>
+      </div>
+
+      <div class="auth-field">
+        <label>Email Address</label>
+        <div class="input-wrap">
+          <span class="input-ico">✉️</span>
+          <input type="email" id="email" placeholder="you@example.com" autocomplete="email">
+          <div class="auth-error" id="email-err">Please enter a valid email</div>
+        </div>
+      </div>
+
+      <div class="auth-field">
+        <label>Password</label>
+        <div class="input-wrap">
+          <span class="input-ico">🔒</span>
+          <input type="password" id="password" placeholder="8+ chars with a number" autocomplete="new-password">
+          <button class="toggle-pw" id="toggle-pw" type="button">Show</button>
+          <div class="auth-error" id="password-err">Use 8+ characters, upper & lower case and a number</div>
+        </div>
+        <div class="strength-meter"><i id="strength-bar"></i></div>
+        <div class="strength-label" id="strength-label"></div>
+      </div>
+
+      <div class="auth-field">
+        <label>Confirm Password</label>
+        <div class="input-wrap">
+          <span class="input-ico">🔒</span>
+          <input type="password" id="confirm" placeholder="Re-enter password" autocomplete="new-password">
+          <div class="auth-error" id="confirm-err">Passwords do not match</div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary auth-btn" id="register-btn">
+        <span class="spinner" id="register-spin"></span><span id="register-label">Create Account</span>
+      </button>
+
+      <div class="auth-alt">Already have an account? <a href="login.html">Login</a></div>
+      <div class="auth-terms">By creating an account, you agree to our <a href="#">Terms</a> & <a href="#">Privacy Policy</a>.</div>
+    </div>
+
+  </div>
+
+  <script>window.SHOPVERSE_ROOT = "../";</script>
+  <script src="../js/data.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/register.js"></script>
+</body>
+</html>

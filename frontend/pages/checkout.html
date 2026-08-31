@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — ShopVerse</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+</head>
+<body>
+
+  <main class="container">
+    <div class="result-bar" style="display:flex;"><h2>Secure Checkout</h2></div>
+
+    <!-- Stepper -->
+    <div class="stepper" id="stepper">
+      <div class="step active" data-step="1">
+        <span class="step-num">1</span><span class="step-label">Shipping</span>
+      </div>
+      <div class="step-line" data-line="1"></div>
+      <div class="step" data-step="2">
+        <span class="step-num">2</span><span class="step-label">Review</span>
+      </div>
+      <div class="step-line" data-line="2"></div>
+      <div class="step" data-step="3">
+        <span class="step-num">3</span><span class="step-label">Payment</span>
+      </div>
+    </div>
+
+    <div class="checkout-wrap" id="checkout-wrap">
+      <div class="checkout-main" id="checkout-main"></div>
+      <aside class="checkout-side summary-card" id="checkout-side">
+        <h3>Order Summary</h3>
+        <div id="checkout-summary"></div>
+      </aside>
+    </div>
+  </main>
+
+  <script>window.SHOPVERSE_ROOT = "../";</script>
+  <script src="../js/data.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/auth.js"></script>
+  <script src="../js/components.js"></script>
+  <script src="../js/checkout.js"></script>
+</body>
+</html>
